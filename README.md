@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+- 🔭 I’m currently working on developing my self ;) 
+- 🌱 I’m currently learning cloud
+- 🤔 I’m looking for help with Training opportunity
+- 💬 Ask me about anything
+- 📫 How to reach me: engminakhairy@hotmail.com
+- ⚡ Fun fact: A cloud weighs around a million tonnes :D
+
 <!--
 **Manomina/Manomina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
